@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    background-color: #1e272e;
+    color: #fff;
+    padding: 15px 0;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #00d2d3;
+    text-decoration: none;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* დეტალების კონტეინერი - Flexbox მიდგომა */
+.product-details-container {
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    margin-top: 30px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+}
+
+.product-single {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.single-img {
+    max-width: 450px;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.single-info {
+    flex: 1;
+}
+
+.single-info h1 {
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.category {
+    background-color: #dfe6e9;
+    color: #2d3436;
+    padding: 5px 12px;
+    border-radius: 20px;
+    display: inline-block;
+    font-size: 12px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.price {
+    font-size: 26px;
+    font-weight: bold;
+    color: #ee5253;
+    margin-bottom: 25px;
+}
+
+.btn-detail-add {
+    background-color: #10ac84;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-detail-add:hover {
+    background-color: #1dd1a1;
+}
+
+.loading-text {
+    text-align: center;
+    font-size: 18px;
+    color: #7f8c8d;
+}
+
+footer {
+    background-color: #1e272e;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* რესპონსივ მედია ქუერი ტაბლეტისთვის და მობილურისთვის */
+@media (max-width: 768px) {
+    .product-single {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .single-img {
+        max-width: 300px;
+    }
+
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>თქვენი კალათა</title>
+    <link rel="stylesheet" href="cart.css">
+</head>
+
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">TechStore</a>
+            <nav>
+                <a href="index.html">მთავარი</a>
+                <a href="cart.html" class="active">კალათა</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>თქვენი კალათა</h1>
+
+        <div id="cart-items" class="cart-items-container">
+        </div>
+
+        <div id="cart-total" class="cart-total-box">
+        </div>
+
+        <section class="checkout-section">
+            <h2>შეკვეთის გაფორმება</h2>
+            <form id="checkout-form">
+                <div class="form-group">
+                    <label for="username">სრული სახელი:</label>
+                    <input type="text" id="username" placeholder="მაგ: გიორგი ბერიძე">
+                    <span class="error-msg" id="name-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">ელ-ფოსტა:</label>
+                    <input type="email" id="email" placeholder="მაგ: example@btu.edu.ge">
+                    <span class="error-msg" id="email-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">მიწოდების მისამართი:</label>
+                    <input type="text" id="address" placeholder="მაგ: ჭავჭავაძის გამზ. 25">
+                    <span class="error-msg" id="address-error"></span>
+                </div>
+
+                <button type="submit" class="btn btn-submit">ყიდვა</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TechStore. ყველა უფლება დაცულია.</p>
+    </footer>
+
+    <script src="cart.js"></script>
+</body>
+
+</html>
